@@ -1,0 +1,25 @@
+<?php
+
+class Perangkatkeras
+{
+    public $nama_perangkat;
+    private $merek_perangkat;
+    protected $jumlah;
+
+    public function setDataperangkat($nama_perangkat, $merek_perangkat,$jumlah)
+    {
+        $this->namaa = $nama_perangkat;
+        $this->merek = $merek_perangkat;
+        $this->jumlah = $jumlah;
+    }
+
+    public function getDataperangkat()
+    {
+        return  "Nama perangkat:" , $this->nama , "<br>" .
+                "Merek perangkat:" ,$this->merek , "<br>" .
+                "Jumlah:" , $this->Jumlah , "<br>";
+    }
+}
+$perangkatkeras = new perangkatkeras();
+$perangkatkeras->setDataperangkat('Nama' , 'Merek' , 'Jumlah');
+echo $perangkatkeras->getDataperangkat();
